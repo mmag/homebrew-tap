@@ -1,6 +1,6 @@
 cask "oricmd" do
-  version "0.15.2b"
-  sha256 "403193341b9d8cdac3e52842dc18c943c5d80edc026d01c412ab6ba14d7c577e"
+  version "0.15.3b"
+  sha256 "f7f7015fafe06c5fe87540cebe600b2825ac31a58496940b8ba11635e635eb19"
 
   url "https://github.com/mmag/OriCmd/releases/download/v#{version}/OriCmd-#{version}.dmg"
   name "OriCmd"
